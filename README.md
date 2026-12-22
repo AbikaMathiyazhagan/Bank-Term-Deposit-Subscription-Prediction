@@ -98,7 +98,7 @@ The model was selected because it provided a good balance between precision and 
 ## Project Files
 - `Bank_Term_Deposit_Subscription_Prediction.ipynb` – Complete project notebook.
 - `README.md` – Project documentation.
-- 'Banking-call_data.xlsx' - Dataset.
+- `Banking-call_data.xlsx` - Dataset.
 
 ## Conclusion
 This project demonstrates how machine learning can help banks predict customer term deposit subscriptions and improve the effectiveness of direct marketing campaigns.
