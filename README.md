@@ -1,5 +1,5 @@
 # Bank-Term-Deposit-Subscription-Prediction
-ML Project which predicts Bank's Term Deposit Subscription by analysing the customer's Demographic,Financial and Campaign relatedAttributes.
+ML Project which predicts Bank's Term Deposit Subscription by analysing the customer's Demographic,Financial and Campaign related Attributes.
 # Bank Term Deposit Subscription Prediction
 
 ## Project Overview
